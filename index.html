@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portal institucional da Secretaria Municipal de Esporte e Lazer de Júlio de Castilhos - RS.">
+<title>Secretaria Municipal de Esporte e Lazer | Júlio de Castilhos</title>
+<style>
+:root{--blue:#073b70;--blue2:#0b5da8;--sky:#eaf4fc;--ink:#172638;--muted:#607184;--white:#fff;--line:#dce6ef;--gold:#e7b84b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.55;background:#f7f9fc}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+.topbar{background:#052d55;color:#eaf4fc;font-size:.88rem;padding:8px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 14px #0a315012}.head{min-height:90px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:14px}.crest{width:64px;height:72px;border:2px dashed #9bb3c9;border-radius:10px;display:grid;place-items:center;text-align:center;color:#42617d;font-size:.65rem;font-weight:bold;padding:5px;background:#f6f9fc}.brand strong{display:block;color:var(--blue);font-size:1.05rem;line-height:1.25}.brand small{color:var(--muted);letter-spacing:.08em;font-size:.72rem}
+nav{display:flex;gap:22px;align-items:center;font-weight:700;font-size:.9rem;color:#29435d}nav a:hover{color:var(--blue2)}.menu{display:none;background:var(--blue);color:white;border:0;border-radius:8px;padding:10px 13px;font-size:1rem}
+.hero{background:linear-gradient(115deg,#052d55f2,#0b5da8d9),url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1800&q=80');background-size:cover;background-position:center;color:white;padding:76px 0 72px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:390px;height:390px;border:55px solid #ffffff12;border-radius:50%;right:-100px;top:-130px}
+.hero-content{position:relative;z-index:1;max-width:720px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-weight:700;font-size:.78rem;color:#c8e5ff}.hero h1{font-size:clamp(2.2rem,5vw,4.1rem);line-height:1.06;margin:14px 0 18px}.hero p{font-size:1.12rem;max-width:620px;color:#e4f1fc;margin:0 0 27px}.btn{display:inline-block;background:var(--gold);color:#1e2d3b;font-weight:800;padding:12px 19px;border-radius:7px}.btn:hover{filter:brightness(1.05)}
+.quick{margin-top:-27px;position:relative;z-index:2}.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.quick a{background:white;border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:0 8px 25px #163a5910;display:flex;gap:12px;align-items:center;font-weight:700;color:var(--blue)}.ico{width:42px;height:42px;display:grid;place-items:center;background:var(--sky);border-radius:10px;font-size:1.35rem;flex-shrink:0}
+section{padding:66px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:25px}.kicker{color:var(--blue2);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.75rem}.section-head h2{font-size:clamp(1.7rem,3vw,2.4rem);color:var(--blue);margin:5px 0 0}.section-head p{color:var(--muted);margin:0;max-width:470px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:0 5px 20px #15365308}.card-img{height:175px;background:linear-gradient(135deg,#dcecf8,#a9cce8);display:grid;place-items:center;color:#355b7b;font-size:2.3rem}.card-body{padding:20px}.tag{display:inline-block;background:#eaf4fc;color:#12558e;border-radius:30px;padding:4px 9px;font-size:.72rem;font-weight:800}.card h3{color:var(--blue);font-size:1.12rem;margin:12px 0 8px}.card p{color:var(--muted);font-size:.92rem;margin:0 0 14px}.more{font-weight:800;color:var(--blue2);font-size:.9rem}
+.about{background:#edf5fb}.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}.about h2{font-size:2.2rem;color:var(--blue);line-height:1.15;margin:8px 0 15px}.about p{color:#4e6276}.info-panel{background:white;border:1px solid var(--line);border-radius:14px;padding:25px}.info-row{padding:13px 0;border-bottom:1px solid var(--line)}.info-row:last-child{border:0}.info-row b{display:block;color:var(--blue)}
+.sports-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.sport{background:var(--blue);color:white;border-radius:13px;padding:24px;min-height:160px}.sport:nth-child(2){background:#0b5da8}.sport:nth-child(3){background:#174e79}.sport .symbol{font-size:1.8rem}.sport h3{margin:10px 0 5px}.sport p{margin:0;color:#e0effb;font-size:.9rem}
+.notice{background:#fff8e8;border-left:4px solid var(--gold);padding:17px 20px;border-radius:8px;color:#5a4a2c;margin-top:22px;font-size:.9rem}
+.contact{background:#07345f;color:white}.contact h2{font-size:2rem;margin:0 0 10px}.contact p{color:#d9e8f5}.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:35px}.contact-box{background:#ffffff12;border:1px solid #ffffff28;border-radius:12px;padding:22px}.contact-box b{display:block;color:#fff;margin-bottom:4px}.contact-box span{color:#d9e8f5}
+footer{background:#042746;color:#d1e0ed;padding:20px 0;font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:850px){nav{display:none;position:absolute;top:90px;left:0;right:0;background:white;padding:18px 4%;box-shadow:0 8px 15px #1232;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.quick-grid{grid-template-columns:repeat(2,1fr)}.cards,.sports-grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.topbar .wrap{font-size:.78rem}.brand strong{font-size:.88rem}.crest{width:52px;height:60px}.hero{padding:58px 0}.quick-grid,.cards,.sports-grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:8px}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Prefeitura Municipal de Júlio de Castilhos – RS</span><span>Portal institucional • Esporte e Lazer</span></div></div>
+<header><div class="wrap head">
+  <a class="brand" href="#inicio" aria-label="Página inicial">
+    <div class="crest" title="Substituir pelo brasão oficial">INSERIR<br>BRASÃO<br>OFICIAL</div>
+    <div><strong>SECRETARIA MUNICIPAL<br>DE ESPORTE E LAZER</strong><small>JÚLIO DE CASTILHOS • RS</small></div>
+  </a>
+  <button class="menu" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰ Menu</button>
+  <nav id="nav"><a href="#inicio">Início</a><a href="#noticias">Notícias</a><a href="#secretaria">A Secretaria</a><a href="#esportes">Esportes</a><a href="#contato">Contato</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-content">
+  <div class="eyebrow">Movimento • Participação • Qualidade de vida</div>
+  <h1>Esporte que aproxima. Lazer que transforma.</h1>
+  <p>Um espaço para acompanhar ações, projetos, eventos e competições promovidos pela Secretaria Municipal de Esporte e Lazer de Júlio de Castilhos.</p>
+  <a class="btn" href="#noticias">Acompanhe as novidades</a>
+</div></section>
+<div class="wrap quick"><div class="quick-grid">
+  <a href="#noticias"><span class="ico">📰</span><span>Notícias e comunicados</span></a>
+  <a href="#esportes"><span class="ico">🏆</span><span>Competições esportivas</span></a>
+  <a href="#agenda"><span class="ico">📅</span><span>Agenda de atividades</span></a>
+  <a href="#contato"><span class="ico">✉️</span><span>Fale com a Secretaria</span></a>
+</div></div>
+<section id="noticias"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">Fique informado</div><h2>Notícias e comunicados</h2></div><p>Publicações oficiais, avisos de funcionamento, resultados e informações de interesse da comunidade.</p></div>
+  <div class="cards">
+    <article class="card"><div class="card-img">📢</div><div class="card-body"><span class="tag">Comunicados</span><h3>Comunicados da Secretaria</h3><p>Espaço destinado à divulgação de avisos, alterações de horários e informações oficiais.</p><a class="more" href="#contato">Acompanhe →</a></div></article>
+    <article class="card"><div class="card-img">⚽</div><div class="card-body"><span class="tag">Campeonatos</span><h3>Competições municipais</h3><p>Confira aqui notícias, resultados, tabelas e informações dos campeonatos municipais.</p><a class="more" href="#esportes">Saiba mais →</a></div></article>
+    <article class="card"><div class="card-img">🤝</div><div class="card-body"><span class="tag">Comunidade</span><h3>Projetos e ações esportivas</h3><p>Divulgação de iniciativas, atividades e ações desenvolvidas no município.</p><a class="more" href="#secretaria">Conheça →</a></div></article>
+  </div>
+  <div class="notice"><b>Área de publicação:</b> os cartões acima são exemplos de estrutura. Substitua-os por notícias oficiais, com texto, data e imagens confirmados antes de publicar.</div>
+</div></section>
+<section class="about" id="secretaria"><div class="wrap about-grid">
+  <div><div class="kicker">Conheça nosso trabalho</div><h2>Sobre a Secretaria</h2><p>A Secretaria Municipal de Esporte e Lazer atua no incentivo à prática esportiva, na promoção do lazer e no apoio a atividades que contribuam para a integração e a qualidade de vida da comunidade de Júlio de Castilhos.</p><p>Por meio deste portal, a população poderá acompanhar informações institucionais, ações, projetos, eventos e serviços relacionados ao esporte e ao lazer no município.</p></div>
+  <div class="info-panel"><div class="kicker">Informações institucionais</div><div class="info-row"><b>Órgão</b><span>Secretaria Municipal de Esporte e Lazer</span></div><div class="info-row"><b>Município</b><span>Júlio de Castilhos – Rio Grande do Sul</span></div><div class="info-row"><b>Administração municipal</b><span>Inserir nome e link oficial da Prefeitura, se desejado.</span></div><div class="info-row"><b>Atendimento</b><span>Inserir endereço, telefone e horário oficial de atendimento.</span></div></div>
+</div></section>
+<section id="esportes"><div class="wrap"><div class="section-head"><div><div class="kicker">Participe</div><h2>Esporte e lazer no município</h2></div><p>Áreas que podem reunir calendários, regulamentos, inscrições e resultados em um só lugar.</p></div>
+  <div class="sports-grid"><div class="sport"><div class="symbol">⚽</div><h3>Competições</h3><p>Campeonatos, jogos, tabelas e resultados.</p></div><div class="sport"><div class="symbol">🏐</div><h3>Modalidades</h3><p>Informações sobre modalidades e atividades esportivas.</p></div><div class="sport"><div class="symbol">🏃</div><h3>Eventos e lazer</h3><p>Eventos comunitários, atividades e programação.</p></div></div>
+</div></section>
+<section class="about" id="agenda"><div class="wrap"><div class="section-head"><div><div class="kicker">Programação</div><h2>Agenda esportiva</h2></div><p>Consulte a programação oficial de atividades e eventos.</p></div><div class="info-panel"><b>Agenda em atualização</b><p style="margin-bottom:0;color:#607184">Os próximos eventos serão divulgados neste espaço após confirmação de datas, horários e locais.</p></div></div></section>
+<section class="contact" id="contato"><div class="wrap contact-grid"><div><div class="eyebrow">Estamos à disposição</div><h2>Entre em contato</h2><p>Para dúvidas, informações sobre atividades ou orientações, utilize os canais oficiais da Prefeitura Municipal.</p><p><b>Importante:</b> complete os dados de contato abaixo antes de disponibilizar o portal ao público.</p></div><div class="contact-box"><b>Secretaria Municipal de Esporte e Lazer</b><span>Júlio de Castilhos – RS</span><hr style="border:0;border-top:1px solid #ffffff35;margin:16px 0"><b>Telefone</b><span>Inserir telefone institucional</span><br><br><b>E-mail</b><span>Inserir e-mail institucional</span><br><br><b>Endereço</b><span>Inserir endereço de atendimento</span></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Secretaria Municipal de Esporte e Lazer – Júlio de Castilhos/RS</span><span>Portal institucional • Informações oficiais</span></div></footer>
+<script>
+const btn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false')}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
